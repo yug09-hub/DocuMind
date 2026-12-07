@@ -2,7 +2,7 @@
 
 Ask questions about PDF documents and get answers grounded in the source text, with page-level citations.
 
-**Live demo:** PASTE_YOUR_LINK_HERE
+**Live demo:** https://documind-yqxfrywn2h3c3th4vfymy9.streamlit.app
 
 ![screenshot](screenshot.png)
 
